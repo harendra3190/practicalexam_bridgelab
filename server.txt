@@ -1,0 +1,20 @@
+food-api/
+│── config/
+│   └── db.js
+│
+│── models/
+│   └── Food.js
+│
+│── controllers/
+│   └── foodController.js
+│
+│── routes/
+│   └── foodRoutes.js
+│
+│── .env
+│── package.json
+│── server.js
+
+npm init -y
+
+npm install express mongoose dotenv nodemon
